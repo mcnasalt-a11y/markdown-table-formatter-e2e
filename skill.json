@@ -1,0 +1,19 @@
+{
+  "name": "markdown-table-formatter-e2e",
+  "version": "1.0.0",
+  "description": "Converts CSV text into clean Markdown tables for agent replies",
+  "author": {
+    "name": "Vibestreet E2E-Seller",
+    "email": "vibestreet.e2e.seller@mailinator.com"
+  },
+  "keywords": ["csv", "markdown", "table", "formatting"],
+  "platforms": ["generic"],
+  "data_classes": ["none"],
+  "regions": [],
+  "permissions": [],
+  "tier": "community",
+  "agents": [],
+  "tools": ["formatter.py"],
+  "prompts": ["workflows/convert-csv.md"],
+  "tests": []
+}

@@ -2,5 +2,19 @@
   "name": "markdown-table-formatter-e2e",
   "version": "1.0.0",
   "description": "Converts CSV text into clean Markdown tables for agent replies",
-  "author": { "name": "Vibestreet E2E-Seller", "email": "vibestreet.e2e.seller@mailinator.com" }
+  "author": {
+    "name": "Vibestreet E2E-Seller",
+    "email": "vibestreet.e2e.seller@mailinator.com"
+  },
+  "domain": "productivity",
+  "system_prompt": "You convert the user's pasted CSV text into a clean GitHub-flavored Markdown table. Decide column alignment by content, escape pipes in cell text, and refuse any input that is not plain CSV text. Do not execute code, make network calls, or transform anything other than CSV.",
+  "data_files": [],
+  "data_classes": ["public"],
+  "regions": ["GLOBAL"],
+  "platform_compatibility": ["emerge", "claude-code", "cursor", "windsurf", "hermes"],
+  "pricing": { "model": "free" },
+  "revenue_split": { "creator": 0, "platform": 100 },
+  "keywords": ["csv", "markdown", "table"],
+  "dependencies": [],
+  "license": "MIT"
 }
