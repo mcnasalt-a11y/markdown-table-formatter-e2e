@@ -1,6 +1,6 @@
 {
   "name": "markdown-table-formatter-e2e",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Converts CSV text into clean Markdown tables for agent replies",
   "author": {
     "name": "Vibestreet E2E-Seller",
